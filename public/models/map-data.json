@@ -1,0 +1,477 @@
+{
+ "colliders": [
+  {
+   "tag": "building-a.fbx",
+   "minX": -32.73,
+   "maxX": -24.77,
+   "minZ": -38.23,
+   "maxZ": -29.77,
+   "top": 11.64
+  },
+  {
+   "tag": "building-b.fbx",
+   "minX": -33.11,
+   "maxX": -24.38,
+   "minZ": 29.77,
+   "maxZ": 38.23,
+   "top": 11.64
+  },
+  {
+   "tag": "building-c.fbx",
+   "minX": -38.9,
+   "maxX": -29.09,
+   "minZ": 24.77,
+   "maxZ": 32.73,
+   "top": 8.04
+  },
+  {
+   "tag": "building-d.fbx",
+   "minX": 29.95,
+   "maxX": 38.05,
+   "minZ": 24.97,
+   "maxZ": 32.53,
+   "top": 11.64
+  },
+  {
+   "tag": "building-e.fbx",
+   "minX": -24.63,
+   "maxX": -9.87,
+   "minZ": -38.54,
+   "maxZ": -29.46,
+   "top": 8.04
+  },
+  {
+   "tag": "building-f.fbx",
+   "minX": -21.03,
+   "maxX": -13.47,
+   "minZ": 29.36,
+   "maxZ": 38.64,
+   "top": 15.24
+  },
+  {
+   "tag": "building-g.fbx",
+   "minX": -38.15,
+   "maxX": -29.85,
+   "minZ": 12.89,
+   "maxZ": 21.61,
+   "top": 15.24
+  },
+  {
+   "tag": "building-h.fbx",
+   "minX": 29.46,
+   "maxX": 38.54,
+   "minZ": 13.27,
+   "maxZ": 21.23,
+   "top": 11.64
+  },
+  {
+   "tag": "building-i.fbx",
+   "minX": -11.33,
+   "maxX": -0.17,
+   "minZ": 28.14,
+   "maxZ": 39.86,
+   "top": 15.12
+  },
+  {
+   "tag": "building-j.fbx",
+   "minX": -40.03,
+   "maxX": -27.97,
+   "minZ": -3.63,
+   "maxZ": 15.13,
+   "top": 15.24
+  },
+  {
+   "tag": "building-k.fbx",
+   "minX": 29.76,
+   "maxX": 38.24,
+   "minZ": -3.63,
+   "maxZ": 15.13,
+   "top": 13.23
+  },
+  {
+   "tag": "building-l.fbx",
+   "minX": -0.41,
+   "maxX": 11.91,
+   "minZ": 27.69,
+   "maxZ": 40.31,
+   "top": 20.43
+  },
+  {
+   "tag": "building-m.fbx",
+   "minX": -39.59,
+   "maxX": -28.41,
+   "minZ": -11.33,
+   "maxZ": -0.17,
+   "top": 28.35
+  },
+  {
+   "tag": "building-n.fbx",
+   "minX": 25.81,
+   "maxX": 42.19,
+   "minZ": -16.19,
+   "maxZ": 4.69,
+   "top": 22.32
+  },
+  {
+   "tag": "building-a.fbx",
+   "minX": 13.27,
+   "maxX": 21.23,
+   "minZ": -38.23,
+   "maxZ": -29.77,
+   "top": 11.64
+  },
+  {
+   "tag": "building-b.fbx",
+   "minX": 12.89,
+   "maxX": 21.62,
+   "minZ": 29.77,
+   "maxZ": 38.23,
+   "top": 11.64
+  },
+  {
+   "tag": "building-c.fbx",
+   "minX": -38.9,
+   "maxX": -29.09,
+   "minZ": -21.23,
+   "maxZ": -13.27,
+   "top": 8.04
+  },
+  {
+   "tag": "building-d.fbx",
+   "minX": 29.95,
+   "maxX": 38.05,
+   "minZ": -21.03,
+   "maxZ": -13.47,
+   "top": 11.64
+  },
+  {
+   "tag": "building-e.fbx",
+   "minX": 21.37,
+   "maxX": 36.13,
+   "minZ": -38.54,
+   "maxZ": -29.46,
+   "top": 8.04
+  },
+  {
+   "tag": "building-f.fbx",
+   "minX": 24.97,
+   "maxX": 32.53,
+   "minZ": 29.36,
+   "maxZ": 38.64,
+   "top": 15.24
+  },
+  {
+   "tag": "building-g.fbx",
+   "minX": -38.15,
+   "maxX": -29.85,
+   "minZ": -33.12,
+   "maxZ": -24.39,
+   "top": 15.24
+  },
+  {
+   "tag": "building-h.fbx",
+   "minX": 29.46,
+   "maxX": 38.54,
+   "minZ": -32.73,
+   "maxZ": -24.77,
+   "top": 11.64
+  },
+  {
+   "tag": "building-skyscraper-c.fbx",
+   "minX": -46.49,
+   "maxX": -29.51,
+   "minZ": -46.49,
+   "maxZ": -29.51,
+   "top": 36.72
+  },
+  {
+   "tag": "building-skyscraper-d.fbx",
+   "minX": 29.51,
+   "maxX": 46.49,
+   "minZ": -46.49,
+   "maxZ": -29.51,
+   "top": 49.23
+  },
+  {
+   "tag": "building-skyscraper-a.fbx",
+   "minX": -46.65,
+   "maxX": -29.35,
+   "minZ": 29.35,
+   "maxZ": 46.65,
+   "top": 25.92
+  },
+  {
+   "tag": "building-skyscraper-b.fbx",
+   "minX": 29.35,
+   "maxX": 46.65,
+   "minZ": 29.35,
+   "maxZ": 46.65,
+   "top": 40.32
+  },
+  {
+   "tag": "capitolio",
+   "minX": -8.42,
+   "maxX": 8.42,
+   "minZ": -47.07,
+   "maxZ": -30.93,
+   "top": 53.04
+  },
+  {
+   "tag": "low-detail-building-wide-a.fbx",
+   "minX": -17.5,
+   "maxX": -8.5,
+   "minZ": -39.25,
+   "maxZ": -34.75,
+   "top": 9.9
+  },
+  {
+   "tag": "low-detail-building-wide-b.fbx",
+   "minX": 8.5,
+   "maxX": 17.5,
+   "minZ": -39.25,
+   "maxZ": -34.75,
+   "top": 10.35
+  },
+  {
+   "tag": "obelisk",
+   "minX": -2.18,
+   "maxX": 2.18,
+   "minZ": -2.18,
+   "maxZ": 2.18,
+   "top": 9.22
+  },
+  {
+   "tag": "crates",
+   "minX": 5.19,
+   "maxX": 7.8,
+   "minZ": -8.42,
+   "maxZ": -3.58,
+   "top": 1.37
+  },
+  {
+   "tag": "crates",
+   "minX": -10.14,
+   "maxX": -7.41,
+   "minZ": 1.58,
+   "maxZ": 6.42,
+   "top": 1.15
+  },
+  {
+   "tag": "crates",
+   "minX": -1.97,
+   "maxX": 0.65,
+   "minZ": -15.42,
+   "maxZ": -10.58,
+   "top": 1.52
+  },
+  {
+   "tag": "crates",
+   "minX": 10.3,
+   "maxX": 12.91,
+   "minZ": 7.58,
+   "maxZ": 12.42,
+   "top": 1.02
+  },
+  {
+   "tag": "crates",
+   "minX": -15.25,
+   "maxX": -12.41,
+   "minZ": -11.42,
+   "maxZ": -6.58,
+   "top": 1.43
+  },
+  {
+   "tag": "crates",
+   "minX": 1.1,
+   "maxX": 3.71,
+   "minZ": 12.58,
+   "maxZ": 17.42,
+   "top": 0.91
+  },
+  {
+   "tag": "crates",
+   "minX": -6.05,
+   "maxX": -3.41,
+   "minZ": -20.42,
+   "maxZ": -15.58,
+   "top": 1.63
+  },
+  {
+   "tag": "crates",
+   "minX": 13.36,
+   "maxX": 15.98,
+   "minZ": -5.42,
+   "maxZ": -0.58,
+   "top": 1.3
+  },
+  {
+   "tag": "crate-wide.fbx",
+   "minX": -8.62,
+   "maxX": -4.54,
+   "minZ": 9.63,
+   "maxZ": 14.94,
+   "top": 1.57
+  },
+  {
+   "tag": "crate-wide.fbx",
+   "minX": 7.07,
+   "maxX": 10.51,
+   "minZ": 0.33,
+   "maxZ": 5.56,
+   "top": 1.52
+  },
+  {
+   "tag": "construction-barrier.fbx",
+   "minX": -4.12,
+   "maxX": -3.88,
+   "minZ": -1.19,
+   "maxZ": -0.81,
+   "top": 0.22
+  },
+  {
+   "tag": "construction-barrier.fbx",
+   "minX": 4.88,
+   "maxX": 5.12,
+   "minZ": 0.81,
+   "maxZ": 1.19,
+   "top": 0.22
+  },
+  {
+   "tag": "construction-barrier.fbx",
+   "minX": 0.81,
+   "maxX": 1.19,
+   "minZ": -5.12,
+   "maxZ": -4.88,
+   "top": 0.22
+  },
+  {
+   "tag": "construction-barrier.fbx",
+   "minX": -1.19,
+   "maxX": -0.81,
+   "minZ": 5.88,
+   "maxZ": 6.12,
+   "top": 0.22
+  },
+  {
+   "tag": "dumpster.fbx",
+   "minX": 16.66,
+   "maxX": 17.61,
+   "minZ": -15.59,
+   "maxZ": -14.64,
+   "top": 0.59
+  },
+  {
+   "tag": "dumpster.fbx",
+   "minX": -17.76,
+   "maxX": -16.68,
+   "minZ": 14.43,
+   "maxZ": 15.36,
+   "top": 0.39
+  }
+ ],
+ "waypoints": [
+  [
+   -20,
+   20
+  ],
+  [
+   -20,
+   0
+  ],
+  [
+   -20,
+   -20
+  ],
+  [
+   0,
+   24
+  ],
+  [
+   0,
+   -24
+  ],
+  [
+   20,
+   20
+  ],
+  [
+   20,
+   0
+  ],
+  [
+   20,
+   -20
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   -10,
+   12
+  ],
+  [
+   10,
+   -12
+  ],
+  [
+   -12,
+   -10
+  ],
+  [
+   12,
+   12
+  ],
+  [
+   6,
+   20
+  ],
+  [
+   -6,
+   -20
+  ],
+  [
+   24,
+   6
+  ],
+  [
+   -24,
+   -6
+  ],
+  [
+   14,
+   -4
+  ],
+  [
+   -14,
+   4
+  ]
+ ],
+ "spawns": [
+  [
+   -26,
+   26
+  ],
+  [
+   26,
+   26
+  ],
+  [
+   -26,
+   -26
+  ],
+  [
+   26,
+   -26
+  ],
+  [
+   0,
+   26
+  ],
+  [
+   0,
+   -26
+  ]
+ ],
+ "arenaHalf": 30
+}

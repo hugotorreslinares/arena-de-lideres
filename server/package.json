@@ -1,0 +1,9 @@
+{
+  "name": "arena-de-lideres-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Servidor autoritativo multiplayer Arena de Lideres",
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": { "ws": "^8.18.0" }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arena de Líderes — FPS en navegador</title>
+</head>
+<body>
+<div id="scene"></div>
+
+<div id="hud" class="hidden">
+  <div id="killfeed"></div>
+  <div id="scoreboard"></div>
+  <div id="crosshair"><span class="ch t"></span><span class="ch b"></span><span class="ch l"></span><span class="ch r"></span><span class="dot"></span></div>
+  <div id="hitmarker">✕</div>
+  <div id="center-msg"></div>
+  <div id="damage-vignette"></div>
+  <div id="bottom-left">
+    <div id="hud-leader">—</div>
+    <div id="healthbar-wrap"><div id="healthbar"></div><span id="shieldbar"></span></div>
+    <div id="healthnum">100</div>
+  </div>
+  <div id="abilities">
+    <div class="ability" id="q-box">
+      <div class="ab-key">Q</div>
+      <div class="ab-info"><div class="ab-name" id="q-name">—</div><div class="ab-bar"><div id="q-fill"></div></div></div>
+      <div class="ab-cd" id="q-cd"></div>
+    </div>
+    <div class="ability" id="e-box">
+      <div class="ab-key">E</div>
+      <div class="ab-info"><div class="ab-name" id="e-name">—</div><div class="ab-bar ult"><div id="e-fill"></div></div></div>
+      <div class="ab-cd" id="e-cd"></div>
+    </div>
+  </div>
+  <div id="bottom-right">
+    <div id="ammo"><span id="ammo-num">30</span><span id="ammo-res">/ ∞</span></div>
+    <div id="reload-hint">R recargar</div>
+    <div id="weapon-name">Blaster-e</div>
+  </div>
+  <div id="player-banner"></div>
+  <div id="lock-hint" class="hidden">Mueve el ratón a los bordes para girar · click en pantalla para capturar</div>
+</div>
+
+<div id="menu">
+  <div class="menu-inner">
+    
+    <h1>Arena de <span>Líderes</span></h1>
+    <p class="tagline">Seis líderes, un rifle y poderes según su historia</p>
+    <div id="cards"></div>
+    <div class="menu-row">
+      <div class="target-label">Objetivo:
+        <button type="button" class="target-btn" data-val="10">10 bajas</button>
+        <button type="button" class="target-btn selected" data-val="15">15 bajas</button>
+        <button type="button" class="target-btn" data-val="25">25 bajas</button>
+      </div>
+      <button id="play-btn" disabled>Cargando modelos…</button>
+    </div>
+    <div class="mp-row">
+      <span class="mp-label">Multijugador</span>
+      <button type="button" id="mp-create" class="mp-btn primary">Crear partida</button>
+      <input id="mp-code" maxlength="4" placeholder="Código" autocomplete="off">
+      <button type="button" id="mp-join" class="mp-btn">Unirse</button>
+      <span id="mp-status"></span>
+    </div>
+    <div class="controls-grid">
+      <span><b>WASD</b> mover</span><span><b>Ratón</b> mirar</span><span><b>Click izq.</b> disparar</span><span><b>Click der.</b> apuntar</span>
+      <span><b>Shift</b> correr</span><span><b>Espacio</b> saltar</span><span><b>C</b> agacharse</span><span><b>R</b> recargar</span><span><b>Q</b> habilidad</span><span><b>E</b> definitiva</span><span><b>Esc</b> pausa</span>
+    </div>
+    <p class="disclaimer">Juego satírico ficticio hecho por fans, sin afiliación con las personas retratadas ni con ningún partido. Modelos 3D: Kenney (CC0) y ejemplos de three.js</p>
+  </div>
+</div>
+
+<div id="pause" class="overlay hidden">
+  <div class="panel">
+    <h2>Pausa</h2>
+    <button id="resume-btn">Reanudar</button>
+    <button id="change-btn">Cambiar líder</button>
+  </div>
+</div>
+
+<div id="end" class="overlay hidden">
+  <div class="panel">
+    
+    <h2 id="winner-name">—</h2>
+    <div id="end-stats"></div>
+    <button id="again-btn">OTRA VEZ</button>
+    <button id="end-change-btn">Cambiar líder</button>
+  </div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "arena-de-lideres",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FPS navegador: líderes del mundo en arena deathmatch con poderes",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
