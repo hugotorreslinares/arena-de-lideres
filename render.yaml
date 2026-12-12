@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: arena-de-ligeres-mp
+    name: arena-de-lideres-mp
     runtime: node
     rootDir: server
     buildCommand: npm install
