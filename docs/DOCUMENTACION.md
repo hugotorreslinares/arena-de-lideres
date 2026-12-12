@@ -58,7 +58,7 @@ HUD/menús en español: marcador, killfeed, vida con escudo, munición/recarga, 
 - server/server.mjs: servidor Node + ws en un solo fichero. Simula salas a 30 Hz sobre map-data.json (misma física AABB, hitscan en servidor contra cilindros, poderes y bots portados desde src/). Snapshots a 15 Hz; inputs de cliente a 20 Hz.
 - Salas con código de 4 letras: Crear partida (anfitrión, elige objetivo) o Unirse con código. Siempre 6 agentes por sala: los humanos ocupan huecos de bot y el resto son bots del servidor. Si un humano se desconecta, su agente pasa a bot.
 - Cliente (bloque MP en src/main.js): predicción local de movimiento con corrección suave contra snapshot, interpolación de remotos a 15 Hz, eventos (trazadoras, muros, teleportes, anillos, hitmarker, killfeed, fin). Vida, munición, escudo, definitiva y enfriamientos se sincronizan desde el servidor.
-- Despliegue: servidor en Fly.io (fly.toml + Dockerfile en la raíz, puerto desde PORT, /health). Frontend en Vercel con VITE_WS_URL en tiempo de build; sin esa variable el cliente usa ws://127.0.0.1:8787 para desarrollo local (node server/server.mjs).
+- Despliegue: servidor en Render free (blueprint render.yaml en la raíz del repo de GitHub: servicio Node con rootDir server, build npm install, start node server.mjs, health /health, URL arena-de-lideres-mp.onrender.com). Frontend en Vercel con VITE_WS_URL=wss://arena-de-lideres-mp.onrender.com en tiempo de build; sin esa variable, ws://127.0.0.1:8787 en local (node server/server.mjs). Fly.io descartado: exigía tarjeta para crear la app.
 - Limitaciones v1: sin reconexión ni espectadores; el anfitrión inicia la partida al crear sala; el audio de disparos lejanos se sintetiza por evento de trazadora.
 
 ## 5. Pipeline de assets (Blender)
@@ -75,7 +75,7 @@ Optimización: atlas único de texturas Kenney, personajes de 7-28k vértices, m
 
 ## 6. Decisiones tomadas
 
-1. Solo contra bots en v1; online descartado primero (sin servidor ni latencia). El modo demo muestra bots contra bots.
+1. Primero solo contra bots; multijugador añadido después con servidor autoritativo Node+ws (sección 4b), desplegado en Render free con el frontend en Vercel. El modo demo sigue mostrando bots contra bots en local.
 2. Caricatura con tintes/etiquetas en lugar de likeness realista: no hay packs gratuitos fiables de políticos reales; menos riesgo legal y mejor rendimiento.
 3. Bases Soldier/Xbot nativas tras descartar retargets rotos (ver pipeline). Al publicar, sustituir por CC0 de Quaternius siguiendo el mismo pipeline.
 4. Hitscan en lugar de proyectiles: precisión y simplicidad; trazadoras para feedback.
